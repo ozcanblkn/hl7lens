@@ -1,0 +1,31 @@
+{
+  "name": "hl7lens",
+  "version": "0.1.0",
+  "description": "Inspect, validate, anonymize and convert HL7 v2 messages to FHIR R4 — 100% in your browser.",
+  "license": "MIT",
+  "author": "Özcan Balkanlı",
+  "keywords": [
+    "hl7",
+    "hl7v2",
+    "fhir",
+    "healthcare",
+    "interoperability",
+    "anonymization",
+    "de-identification",
+    "medical-devices",
+    "ieee-11073"
+  ],
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
