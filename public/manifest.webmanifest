@@ -1,0 +1,16 @@
+{
+  "name": "hl7lens — HL7 v2 inspector",
+  "short_name": "hl7lens",
+  "description": "Inspect, validate, compare and anonymize HL7 v2 messages and convert them to FHIR R4. Runs entirely in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e131c",
+  "theme_color": "#2747d6",
+  "categories": ["developer", "medical", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
