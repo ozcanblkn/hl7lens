@@ -1,0 +1,24 @@
+name: Bug report
+description: A message is parsed, validated or converted incorrectly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anonymize first.** Use the Anonymize button before pasting a message here. Never post real patient data.
+  - type: textarea
+    id: message
+    attributes:
+      label: Anonymized message
+      render: text
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: Which field or segment, what hl7lens shows, and what the spec (or your interface engine) says.
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
